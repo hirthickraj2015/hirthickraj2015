@@ -42,6 +42,20 @@ console.log("Production systems that actually scale 🚀");
 </div>
 <br>
 
+<!--OSS:START-->
+## 🌐 Open-Source Contributions
+
+**In review**
+
+| Repository | Pull request | Opened |
+|---|---|---|
+| [**docling-project/docling**](https://github.com/docling-project/docling) ⭐ 71.9k | [fix(ods): keep cell comments out of cell text and emit them in NOTES](https://github.com/docling-project/docling/pull/5909) | 2026-12-13 |
+| [**BerriAI/litellm**](https://github.com/BerriAI/litellm) ⭐ 65.0k | [fix(mcp): reject missing OAuth state cookie before decrypting handle](https://github.com/BerriAI/litellm/pull/58123) | 2026-12-11 |
+
+<!--OSS:END-->
+
+<br>
+
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
 <br>
