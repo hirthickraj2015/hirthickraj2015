@@ -45,12 +45,17 @@ console.log("Production systems that actually scale 🚀");
 <!--OSS:START-->
 ## 🌐 Open-Source Contributions
 
+**1 merged PR across 1 AI/ML repository**
+
+| Repository | Pull request | Merged |
+|---|---|---|
+| [**BerriAI/litellm**](https://github.com/BerriAI/litellm) ⭐ 65.1k | [fix(mcp): reject missing OAuth state cookie before decrypting handle](https://github.com/BerriAI/litellm/pull/58123) | 2026-12-14 |
+
 **In review**
 
 | Repository | Pull request | Opened |
 |---|---|---|
-| [**docling-project/docling**](https://github.com/docling-project/docling) ⭐ 71.9k | [fix(ods): keep cell comments out of cell text and emit them in NOTES](https://github.com/docling-project/docling/pull/5909) | 2026-12-13 |
-| [**BerriAI/litellm**](https://github.com/BerriAI/litellm) ⭐ 65.1k | [fix(mcp): reject missing OAuth state cookie before decrypting handle](https://github.com/BerriAI/litellm/pull/58123) | 2026-12-11 |
+| [**docling-project/docling**](https://github.com/docling-project/docling) ⭐ 72.0k | [fix(ods): keep cell comments out of cell text and emit them in NOTES](https://github.com/docling-project/docling/pull/5909) | 2026-12-13 |
 
 <!--OSS:END-->
 
