@@ -55,6 +55,7 @@ console.log("Production systems that actually scale 🚀");
 
 | Repository | Pull request | Opened |
 |---|---|---|
+| [**pipecat-ai/pipecat**](https://github.com/pipecat-ai/pipecat) ⭐ 17.8k | [flows: reject duplicate function names in FlowManager._set_node](https://github.com/pipecat-ai/pipecat/pull/7453) | 2026-12-15 |
 | [**docling-project/docling**](https://github.com/docling-project/docling) ⭐ 72.0k | [fix(ods): keep cell comments out of cell text and emit them in NOTES](https://github.com/docling-project/docling/pull/5909) | 2026-12-13 |
 
 <!--OSS:END-->
