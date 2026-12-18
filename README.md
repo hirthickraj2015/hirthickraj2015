@@ -55,8 +55,8 @@ console.log("Production systems that actually scale 🚀");
 
 | Repository | Pull request | Opened |
 |---|---|---|
-| [**pipecat-ai/pipecat**](https://github.com/pipecat-ai/pipecat) ⭐ 17.9k | [flows: reject duplicate function names in FlowManager._set_node](https://github.com/pipecat-ai/pipecat/pull/7453) | 2026-12-15 |
 | [**BerriAI/litellm**](https://github.com/BerriAI/litellm) ⭐ 65.2k | [fix(proxy): extract snake_case function_declarations for generateContent tool allowlist](https://github.com/BerriAI/litellm/pull/59476) | 2026-12-17 |
+| [**pipecat-ai/pipecat**](https://github.com/pipecat-ai/pipecat) ⭐ 17.9k | [flows: reject duplicate function names in FlowManager._set_node](https://github.com/pipecat-ai/pipecat/pull/7453) | 2026-12-15 |
 | [**deepset-ai/haystack**](https://github.com/deepset-ai/haystack) ⭐ 27.3k | [fix: remove dangling carriage return in DocumentCleaner remove_empty_lines for CRLF text](https://github.com/deepset-ai/haystack/pull/14318) | 2026-12-17 |
 | [**docling-project/docling**](https://github.com/docling-project/docling) ⭐ 72.1k | [fix(ods): keep cell comments out of cell text and emit them in NOTES](https://github.com/docling-project/docling/pull/5909) | 2026-12-13 |
 
