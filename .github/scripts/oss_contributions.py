@@ -18,6 +18,8 @@ README = Path(__file__).resolve().parents[2] / "README.md"
 START, END = "<!--OSS:START-->", "<!--OSS:END-->"
 # Only list well-known projects; small practice or personal-org repos are left out.
 MIN_STARS = int(os.environ.get("MIN_STARS", "1000"))
+# Keep the README short: show at most this many open PRs.
+MAX_OPEN = int(os.environ.get("MAX_OPEN", "6"))
 
 
 def api(url: str) -> dict:
@@ -51,7 +53,7 @@ def repo_cell(item: dict) -> tuple[str, str]:
     full = item["repository_url"].removeprefix("https://api.github.com/repos/")
     s = repo_stars(item)
     star_txt = f"{s / 1000:.1f}k" if s >= 1000 else str(s)
-    return full, f"[**{full}**](https://github.com/{full}) ⭐ {star_txt}"
+    return full, f"[{full}](https://github.com/{full}) ({star_txt} stars)"
 
 
 def row(item: dict, date: str) -> str:
@@ -64,22 +66,24 @@ def build() -> str:
     merged = search("is:merged")
     merged.sort(key=lambda i: i["pull_request"]["merged_at"], reverse=True)
     in_review = search("is:open")
+    in_review.sort(key=lambda i: i["created_at"], reverse=True)
+    in_review = in_review[:MAX_OPEN]
     repos = {repo_cell(i)[0] for i in merged}
 
-    lines = ["## 🌐 Open-Source Contributions", ""]
+    lines = ["**Open source**", ""]
     if merged:
         n, r = len(merged), len(repos)
-        lines += [f"**{n} merged PR{'s' * (n != 1)} across {r} AI/ML repositor{'ies' if r != 1 else 'y'}**", ""]
-    if merged:
-        lines += ["| Repository | Pull request | Merged |", "|---|---|---|"]
+        lines += [f"{n} merged pull request{'s' * (n != 1)} in {r} project{'s' * (r != 1)}. "
+                  "Rebuilt every 6 hours from the GitHub API.", ""]
+        lines += ["| Project | Pull request | Merged |", "|---|---|---|"]
         lines += [row(i, i["pull_request"]["merged_at"][:10]) for i in merged]
         lines.append("")
     if in_review:
-        lines += ["**In review**", "", "| Repository | Pull request | Opened |", "|---|---|---|"]
+        lines += ["In review:", "", "| Project | Pull request | Opened |", "|---|---|---|"]
         lines += [row(i, i["created_at"][:10]) for i in in_review]
         lines.append("")
     if not merged and not in_review:
-        lines += ["_First contributions in progress._", ""]
+        lines += ["First contributions in review.", ""]
     return "\n".join(lines)
 
 
