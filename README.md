@@ -1,6 +1,6 @@
 ### Hirthick Raj
 
-AI Engineer at Spanish Point in Dublin. I build LLM systems: agents, retrieval, and the evaluations that show whether they work. I co-founded [Exocognition](https://github.com/exocognition-labs) with [Arjun Prakash](https://github.com/arjunprakash027), where we build agent tooling in the open.
+AI Engineer at Spanish Point in Dublin. I build LLM systems: agents, retrieval, and the evaluations that show whether they work. Also building [Exocognition](https://github.com/exocognition-labs) with [Arjun Prakash](https://github.com/arjunprakash027), Just two friends building agent tooling in the open and seeing how far we can take it.
 
 **Selected work**
 
