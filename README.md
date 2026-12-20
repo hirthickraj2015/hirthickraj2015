@@ -18,18 +18,18 @@ AI Engineer at Spanish Point in Dublin. I build LLM systems: agents, retrieval, 
 |---|---|---|
 | [lancedb/lancedb](https://github.com/lancedb/lancedb) (12.1k stars) | [fix(python): reuse table embedding functions across writes and queries](https://github.com/lancedb/lancedb/pull/6255) | 2026-12-18 |
 | [lancedb/lancedb](https://github.com/lancedb/lancedb) (12.1k stars) | [fix(python): cache embedding models per instance so alternating models are not reloaded](https://github.com/lancedb/lancedb/pull/6234) | 2026-12-18 |
-| [BerriAI/litellm](https://github.com/BerriAI/litellm) (65.3k stars) | [fix(mcp): reject missing OAuth state cookie before decrypting handle](https://github.com/BerriAI/litellm/pull/58123) | 2026-12-14 |
+| [BerriAI/litellm](https://github.com/BerriAI/litellm) (65.4k stars) | [fix(mcp): reject missing OAuth state cookie before decrypting handle](https://github.com/BerriAI/litellm/pull/58123) | 2026-12-14 |
 
 In review:
 
 | Project | Pull request | Opened |
 |---|---|---|
-| [BerriAI/litellm](https://github.com/BerriAI/litellm) (65.3k stars) | [feat(a2a): add gateway-signed end-user JWT identity for A2A agent calls](https://github.com/BerriAI/litellm/pull/60012) | 2026-12-19 |
+| [BerriAI/litellm](https://github.com/BerriAI/litellm) (65.4k stars) | [feat(guardrails): add pre_a2a_call and Ed25519 JWKS support to MCPJWTSigner](https://github.com/BerriAI/litellm/pull/60012) | 2026-12-19 |
 | [livekit/agents](https://github.com/livekit/agents) (15.8k stars) | [fix(stt): avoid double metrics and nested retries in StreamAdapter.recognize()](https://github.com/livekit/agents/pull/9333) | 2026-12-19 |
 | [lancedb/lancedb](https://github.com/lancedb/lancedb) (12.1k stars) | [fix(python): persist model_copy updates in embedding table metadata](https://github.com/lancedb/lancedb/pull/6507) | 2026-12-19 |
 | [confident-ai/deepeval](https://github.com/confident-ai/deepeval) (20.3k stars) | [fix(metrics): let TranscriptionAccuracyMetric be copied so evaluate() can run it](https://github.com/confident-ai/deepeval/pull/4189) | 2026-12-18 |
 | [livekit/agents](https://github.com/livekit/agents) (15.8k stars) | [fix(openai): let per-call extra_kwargs override LLM options in chat()](https://github.com/livekit/agents/pull/9306) | 2026-12-18 |
-| [BerriAI/litellm](https://github.com/BerriAI/litellm) (65.3k stars) | [fix(proxy): extract snake_case function_declarations for generateContent tool allowlist](https://github.com/BerriAI/litellm/pull/59476) | 2026-12-17 |
+| [BerriAI/litellm](https://github.com/BerriAI/litellm) (65.4k stars) | [fix(proxy): extract snake_case function_declarations for generateContent tool allowlist](https://github.com/BerriAI/litellm/pull/59476) | 2026-12-17 |
 
 <!--OSS:END-->
 
