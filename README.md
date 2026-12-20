@@ -25,12 +25,12 @@ In review:
 
 | Project | Pull request | Opened |
 |---|---|---|
+| [vllm-project/vllm](https://github.com/vllm-project/vllm) (99.2k stars) | [[Bugfix][Tool Calling] Hoist draft-07 definitions in required tool_choice grammar](https://github.com/vllm-project/vllm/pull/75978) | 2026-12-20 |
 | [BerriAI/litellm](https://github.com/BerriAI/litellm) (65.4k stars) | [feat(guardrails): add pre_a2a_call and Ed25519 JWKS support to MCPJWTSigner](https://github.com/BerriAI/litellm/pull/60012) | 2026-12-19 |
-| [livekit/agents](https://github.com/livekit/agents) (15.8k stars) | [fix(stt): avoid double metrics and nested retries in StreamAdapter.recognize()](https://github.com/livekit/agents/pull/9333) | 2026-12-19 |
+| [livekit/agents](https://github.com/livekit/agents) (15.9k stars) | [fix(stt): avoid double metrics and nested retries in StreamAdapter.recognize()](https://github.com/livekit/agents/pull/9333) | 2026-12-19 |
 | [confident-ai/deepeval](https://github.com/confident-ai/deepeval) (20.4k stars) | [fix(metrics): let TranscriptionAccuracyMetric be copied so evaluate() can run it](https://github.com/confident-ai/deepeval/pull/4189) | 2026-12-18 |
-| [livekit/agents](https://github.com/livekit/agents) (15.8k stars) | [fix(openai): let per-call extra_kwargs override LLM options in chat()](https://github.com/livekit/agents/pull/9306) | 2026-12-18 |
+| [livekit/agents](https://github.com/livekit/agents) (15.9k stars) | [fix(openai): let per-call extra_kwargs override LLM options in chat()](https://github.com/livekit/agents/pull/9306) | 2026-12-18 |
 | [BerriAI/litellm](https://github.com/BerriAI/litellm) (65.4k stars) | [fix(proxy): extract snake_case function_declarations for generateContent tool allowlist](https://github.com/BerriAI/litellm/pull/59476) | 2026-12-17 |
-| [deepset-ai/haystack](https://github.com/deepset-ai/haystack) (27.3k stars) | [fix: remove dangling carriage return in DocumentCleaner remove_empty_lines for CRLF text](https://github.com/deepset-ai/haystack/pull/14318) | 2026-12-17 |
 
 <!--OSS:END-->
 
