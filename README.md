@@ -7,7 +7,7 @@ AI Engineer at Spanish Point in Dublin. I build LLM systems: agents, retrieval, 
 - [GraphWiz](https://github.com/exocognition-labs/GraphWiz) ([demo](https://huggingface.co/spaces/hirthickraj2015/graphwiz-ireland)): my Trinity College Dublin MSc dissertation. Five agents turn a history question into CIDOC-CRM SPARQL, add hybrid HNSW and BM25 retrieval, and return a cited answer. The automated grader reported 82%. Re-graded by hand, it is 44%, and that is the number I report.
 - [herdr-limits](https://github.com/exocognition-labs/herdr-limits): routes each agent task to the provider with the most plan quota left.
 - [herdr-space-scope](https://github.com/exocognition-labs/herdr-space-scope): per-workspace filesystem scope and permission memory for coding agents.
-- [agent-skills](https://github.com/hirthickraj2015/agent-skills): the skills and repo playbooks behind the pull requests below.
+- [agent-skills](https://github.com/hirthickraj2015/agent-skills): the skills that unslop my work
 
 <!--OSS:START-->
 **Open source**
