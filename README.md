@@ -25,7 +25,7 @@ In review:
 
 | Project | Pull request | Opened |
 |---|---|---|
-| [vllm-project/vllm](https://github.com/vllm-project/vllm) (99.2k stars) | [[Bugfix][Tool Calling] Hoist draft-07 definitions in required tool_choice grammar](https://github.com/vllm-project/vllm/pull/75978) | 2026-12-20 |
+| [vllm-project/vllm](https://github.com/vllm-project/vllm) (99.3k stars) | [[Bugfix][Tool Calling] Hoist draft-07 definitions in required tool_choice grammar](https://github.com/vllm-project/vllm/pull/75978) | 2026-12-20 |
 | [BerriAI/litellm](https://github.com/BerriAI/litellm) (65.4k stars) | [feat(guardrails): add pre_a2a_call and Ed25519 JWKS support to MCPJWTSigner](https://github.com/BerriAI/litellm/pull/60012) | 2026-12-19 |
 | [livekit/agents](https://github.com/livekit/agents) (15.9k stars) | [fix(stt): avoid double metrics and nested retries in StreamAdapter.recognize()](https://github.com/livekit/agents/pull/9333) | 2026-12-19 |
 | [confident-ai/deepeval](https://github.com/confident-ai/deepeval) (20.4k stars) | [fix(metrics): let TranscriptionAccuracyMetric be copied so evaluate() can run it](https://github.com/confident-ai/deepeval/pull/4189) | 2026-12-18 |
