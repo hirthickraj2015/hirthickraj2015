@@ -12,10 +12,11 @@ AI Engineer at Spanish Point in Dublin. I build LLM systems: agents, retrieval, 
 <!--OSS:START-->
 **Open source**
 
-4 merged pull requests in 2 projects. Rebuilt every 6 hours from the GitHub API.
+5 merged pull requests in 3 projects. Rebuilt every 6 hours from the GitHub API.
 
 | Project | Pull request | Merged |
 |---|---|---|
+| [livekit/agents](https://github.com/livekit/agents) (16.0k stars) | [fix(stt): avoid double metrics and nested retries in StreamAdapter.recognize()](https://github.com/livekit/agents/pull/9333) | 2026-12-22 |
 | [lancedb/lancedb](https://github.com/lancedb/lancedb) (12.1k stars) | [fix(python): persist model_copy updates in embedding table metadata](https://github.com/lancedb/lancedb/pull/6507) | 2026-12-20 |
 | [lancedb/lancedb](https://github.com/lancedb/lancedb) (12.1k stars) | [fix(python): reuse table embedding functions across writes and queries](https://github.com/lancedb/lancedb/pull/6255) | 2026-12-18 |
 | [lancedb/lancedb](https://github.com/lancedb/lancedb) (12.1k stars) | [fix(python): cache embedding models per instance so alternating models are not reloaded](https://github.com/lancedb/lancedb/pull/6234) | 2026-12-18 |
@@ -25,12 +26,12 @@ In review:
 
 | Project | Pull request | Opened |
 |---|---|---|
-| [lancedb/lancedb](https://github.com/lancedb/lancedb) (12.1k stars) | [fix(python): reject bare str and bytes in Expr.isin()](https://github.com/lancedb/lancedb/pull/6779) | 2026-12-21 |
+| [lancedb/lancedb](https://github.com/lancedb/lancedb) (12.1k stars) | [fix(python)!: reject bare str and bytes in Expr.isin()](https://github.com/lancedb/lancedb/pull/6779) | 2026-12-21 |
 | [livekit/agents](https://github.com/livekit/agents) (16.0k stars) | [fix(workflows): accept apostrophes and leading underscores in GetEmailTask](https://github.com/livekit/agents/pull/9388) | 2026-12-21 |
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) (99.3k stars) | [[Bugfix][Tool Calling] Hoist draft-07 definitions in required tool_choice grammar](https://github.com/vllm-project/vllm/pull/75978) | 2026-12-20 |
 | [BerriAI/litellm](https://github.com/BerriAI/litellm) (65.5k stars) | [feat(guardrails): add pre_a2a_call and Ed25519 JWKS support to MCPJWTSigner](https://github.com/BerriAI/litellm/pull/60012) | 2026-12-19 |
-| [livekit/agents](https://github.com/livekit/agents) (16.0k stars) | [fix(stt): avoid double metrics and nested retries in StreamAdapter.recognize()](https://github.com/livekit/agents/pull/9333) | 2026-12-19 |
 | [confident-ai/deepeval](https://github.com/confident-ai/deepeval) (20.4k stars) | [fix(metrics): let TranscriptionAccuracyMetric be copied so evaluate() can run it](https://github.com/confident-ai/deepeval/pull/4189) | 2026-12-18 |
+| [livekit/agents](https://github.com/livekit/agents) (16.0k stars) | [fix(openai): let per-call extra_kwargs override LLM options in chat()](https://github.com/livekit/agents/pull/9306) | 2026-12-18 |
 
 <!--OSS:END-->
 
