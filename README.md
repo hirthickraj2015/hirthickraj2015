@@ -12,10 +12,11 @@ AI Engineer at Spanish Point in Dublin. I build LLM systems: agents, retrieval, 
 <!--OSS:START-->
 **Open source**
 
-5 merged pull requests in 3 projects. Rebuilt every 6 hours from the GitHub API.
+6 merged pull requests in 3 projects. Rebuilt every 6 hours from the GitHub API.
 
 | Project | Pull request | Merged |
 |---|---|---|
+| [BerriAI/litellm](https://github.com/BerriAI/litellm) (65.5k stars) | [fix(proxy): extract snake_case function_declarations for generateContent tool allowlist](https://github.com/BerriAI/litellm/pull/59476) | 2026-12-22 |
 | [livekit/agents](https://github.com/livekit/agents) (16.0k stars) | [fix(stt): avoid double metrics and nested retries in StreamAdapter.recognize()](https://github.com/livekit/agents/pull/9333) | 2026-12-22 |
 | [lancedb/lancedb](https://github.com/lancedb/lancedb) (12.1k stars) | [fix(python): persist model_copy updates in embedding table metadata](https://github.com/lancedb/lancedb/pull/6507) | 2026-12-20 |
 | [lancedb/lancedb](https://github.com/lancedb/lancedb) (12.1k stars) | [fix(python): reuse table embedding functions across writes and queries](https://github.com/lancedb/lancedb/pull/6255) | 2026-12-18 |
