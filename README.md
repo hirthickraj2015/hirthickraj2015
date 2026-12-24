@@ -28,10 +28,10 @@ In review:
 
 | Project | Pull request | Opened |
 |---|---|---|
-| [vllm-project/vllm](https://github.com/vllm-project/vllm) (99.4k stars) | [[Bugfix][KV Offload] Allow SimpleCPUOffloadScheduler without FullAttentionManager](https://github.com/vllm-project/vllm/pull/77306) | 2026-12-23 |
+| [vllm-project/vllm](https://github.com/vllm-project/vllm) (99.5k stars) | [[Bugfix][KV Offload] Allow SimpleCPUOffloadScheduler without FullAttentionManager](https://github.com/vllm-project/vllm/pull/77306) | 2026-12-23 |
 | [lancedb/lancedb](https://github.com/lancedb/lancedb) (12.1k stars) | [fix(python)!: reject bare str and bytes in Expr.isin()](https://github.com/lancedb/lancedb/pull/6779) | 2026-12-21 |
 | [livekit/agents](https://github.com/livekit/agents) (16.0k stars) | [fix(workflows): accept apostrophes and leading underscores in GetEmailTask](https://github.com/livekit/agents/pull/9388) | 2026-12-21 |
-| [vllm-project/vllm](https://github.com/vllm-project/vllm) (99.4k stars) | [[Bugfix][Tool Calling] Hoist draft-07 definitions in required tool_choice grammar](https://github.com/vllm-project/vllm/pull/75978) | 2026-12-20 |
+| [vllm-project/vllm](https://github.com/vllm-project/vllm) (99.5k stars) | [[Bugfix][Tool Calling] Hoist draft-07 definitions in required tool_choice grammar](https://github.com/vllm-project/vllm/pull/75978) | 2026-12-20 |
 | [BerriAI/litellm](https://github.com/BerriAI/litellm) (65.6k stars) | [feat(guardrails): add Ed25519 JWKS support and A2A signing groundwork to MCPJWTSigner](https://github.com/BerriAI/litellm/pull/60012) | 2026-12-19 |
 | [confident-ai/deepeval](https://github.com/confident-ai/deepeval) (20.4k stars) | [fix(metrics): let TranscriptionAccuracyMetric be copied so evaluate() can run it](https://github.com/confident-ai/deepeval/pull/4189) | 2026-12-18 |
 
