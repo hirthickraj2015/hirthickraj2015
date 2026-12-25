@@ -17,12 +17,12 @@ AI Engineer at Spanish Point in Dublin. I build LLM systems: agents, retrieval, 
 | Project | Pull request | Merged |
 |---|---|---|
 | [lancedb/lancedb](https://github.com/lancedb/lancedb) (12.1k stars) | [test(python): cover percent-encoded file:// URIs in JinaEmbeddings](https://github.com/lancedb/lancedb/pull/7037) | 2026-12-23 |
-| [BerriAI/litellm](https://github.com/BerriAI/litellm) (65.9k stars) | [fix(proxy): extract snake_case function_declarations for generateContent tool allowlist](https://github.com/BerriAI/litellm/pull/59476) | 2026-12-22 |
+| [BerriAI/litellm](https://github.com/BerriAI/litellm) (66.0k stars) | [fix(proxy): extract snake_case function_declarations for generateContent tool allowlist](https://github.com/BerriAI/litellm/pull/59476) | 2026-12-22 |
 | [livekit/agents](https://github.com/livekit/agents) (16.0k stars) | [fix(stt): avoid double metrics and nested retries in StreamAdapter.recognize()](https://github.com/livekit/agents/pull/9333) | 2026-12-22 |
 | [lancedb/lancedb](https://github.com/lancedb/lancedb) (12.1k stars) | [fix(python): persist model_copy updates in embedding table metadata](https://github.com/lancedb/lancedb/pull/6507) | 2026-12-20 |
 | [lancedb/lancedb](https://github.com/lancedb/lancedb) (12.1k stars) | [fix(python): reuse table embedding functions across writes and queries](https://github.com/lancedb/lancedb/pull/6255) | 2026-12-18 |
 | [lancedb/lancedb](https://github.com/lancedb/lancedb) (12.1k stars) | [fix(python): cache embedding models per instance so alternating models are not reloaded](https://github.com/lancedb/lancedb/pull/6234) | 2026-12-18 |
-| [BerriAI/litellm](https://github.com/BerriAI/litellm) (65.9k stars) | [fix(mcp): reject missing OAuth state cookie before decrypting handle](https://github.com/BerriAI/litellm/pull/58123) | 2026-12-14 |
+| [BerriAI/litellm](https://github.com/BerriAI/litellm) (66.0k stars) | [fix(mcp): reject missing OAuth state cookie before decrypting handle](https://github.com/BerriAI/litellm/pull/58123) | 2026-12-14 |
 
 In review:
 
@@ -32,7 +32,7 @@ In review:
 | [lancedb/lancedb](https://github.com/lancedb/lancedb) (12.1k stars) | [fix(python)!: reject bare str and bytes in Expr.isin()](https://github.com/lancedb/lancedb/pull/6779) | 2026-12-21 |
 | [livekit/agents](https://github.com/livekit/agents) (16.0k stars) | [fix(workflows): accept apostrophes and leading underscores in GetEmailTask](https://github.com/livekit/agents/pull/9388) | 2026-12-21 |
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) (99.6k stars) | [[Bugfix][Tool Calling] Hoist draft-07 definitions in required tool_choice grammar](https://github.com/vllm-project/vllm/pull/75978) | 2026-12-20 |
-| [BerriAI/litellm](https://github.com/BerriAI/litellm) (65.9k stars) | [feat(guardrails): add Ed25519 JWKS support and A2A signing groundwork to MCPJWTSigner](https://github.com/BerriAI/litellm/pull/60012) | 2026-12-19 |
+| [BerriAI/litellm](https://github.com/BerriAI/litellm) (66.0k stars) | [feat(guardrails): add Ed25519 JWKS support and A2A signing groundwork to MCPJWTSigner](https://github.com/BerriAI/litellm/pull/60012) | 2026-12-19 |
 | [confident-ai/deepeval](https://github.com/confident-ai/deepeval) (20.5k stars) | [fix(metrics): let TranscriptionAccuracyMetric be copied so evaluate() can run it](https://github.com/confident-ai/deepeval/pull/4189) | 2026-12-18 |
 
 <!--OSS:END-->
